@@ -125,12 +125,72 @@ CMakeFiles/kvstore.dir/src/raft/raft_node.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/kvstore.dir/src/raft/raft_node.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/medha/distributed-kv-store/src/raft/raft_node.cpp -o CMakeFiles/kvstore.dir/src/raft/raft_node.cpp.s
 
+CMakeFiles/kvstore.dir/src/network/kv.pb.cc.o: CMakeFiles/kvstore.dir/flags.make
+CMakeFiles/kvstore.dir/src/network/kv.pb.cc.o: /home/medha/distributed-kv-store/src/network/kv.pb.cc
+CMakeFiles/kvstore.dir/src/network/kv.pb.cc.o: CMakeFiles/kvstore.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/medha/distributed-kv-store/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/kvstore.dir/src/network/kv.pb.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/kvstore.dir/src/network/kv.pb.cc.o -MF CMakeFiles/kvstore.dir/src/network/kv.pb.cc.o.d -o CMakeFiles/kvstore.dir/src/network/kv.pb.cc.o -c /home/medha/distributed-kv-store/src/network/kv.pb.cc
+
+CMakeFiles/kvstore.dir/src/network/kv.pb.cc.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/kvstore.dir/src/network/kv.pb.cc.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/medha/distributed-kv-store/src/network/kv.pb.cc > CMakeFiles/kvstore.dir/src/network/kv.pb.cc.i
+
+CMakeFiles/kvstore.dir/src/network/kv.pb.cc.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/kvstore.dir/src/network/kv.pb.cc.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/medha/distributed-kv-store/src/network/kv.pb.cc -o CMakeFiles/kvstore.dir/src/network/kv.pb.cc.s
+
+CMakeFiles/kvstore.dir/src/network/kv.grpc.pb.cc.o: CMakeFiles/kvstore.dir/flags.make
+CMakeFiles/kvstore.dir/src/network/kv.grpc.pb.cc.o: /home/medha/distributed-kv-store/src/network/kv.grpc.pb.cc
+CMakeFiles/kvstore.dir/src/network/kv.grpc.pb.cc.o: CMakeFiles/kvstore.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/medha/distributed-kv-store/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/kvstore.dir/src/network/kv.grpc.pb.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/kvstore.dir/src/network/kv.grpc.pb.cc.o -MF CMakeFiles/kvstore.dir/src/network/kv.grpc.pb.cc.o.d -o CMakeFiles/kvstore.dir/src/network/kv.grpc.pb.cc.o -c /home/medha/distributed-kv-store/src/network/kv.grpc.pb.cc
+
+CMakeFiles/kvstore.dir/src/network/kv.grpc.pb.cc.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/kvstore.dir/src/network/kv.grpc.pb.cc.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/medha/distributed-kv-store/src/network/kv.grpc.pb.cc > CMakeFiles/kvstore.dir/src/network/kv.grpc.pb.cc.i
+
+CMakeFiles/kvstore.dir/src/network/kv.grpc.pb.cc.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/kvstore.dir/src/network/kv.grpc.pb.cc.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/medha/distributed-kv-store/src/network/kv.grpc.pb.cc -o CMakeFiles/kvstore.dir/src/network/kv.grpc.pb.cc.s
+
+CMakeFiles/kvstore.dir/src/network/kv_server.cpp.o: CMakeFiles/kvstore.dir/flags.make
+CMakeFiles/kvstore.dir/src/network/kv_server.cpp.o: /home/medha/distributed-kv-store/src/network/kv_server.cpp
+CMakeFiles/kvstore.dir/src/network/kv_server.cpp.o: CMakeFiles/kvstore.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/medha/distributed-kv-store/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/kvstore.dir/src/network/kv_server.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/kvstore.dir/src/network/kv_server.cpp.o -MF CMakeFiles/kvstore.dir/src/network/kv_server.cpp.o.d -o CMakeFiles/kvstore.dir/src/network/kv_server.cpp.o -c /home/medha/distributed-kv-store/src/network/kv_server.cpp
+
+CMakeFiles/kvstore.dir/src/network/kv_server.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/kvstore.dir/src/network/kv_server.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/medha/distributed-kv-store/src/network/kv_server.cpp > CMakeFiles/kvstore.dir/src/network/kv_server.cpp.i
+
+CMakeFiles/kvstore.dir/src/network/kv_server.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/kvstore.dir/src/network/kv_server.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/medha/distributed-kv-store/src/network/kv_server.cpp -o CMakeFiles/kvstore.dir/src/network/kv_server.cpp.s
+
+CMakeFiles/kvstore.dir/src/network/kv_client.cpp.o: CMakeFiles/kvstore.dir/flags.make
+CMakeFiles/kvstore.dir/src/network/kv_client.cpp.o: /home/medha/distributed-kv-store/src/network/kv_client.cpp
+CMakeFiles/kvstore.dir/src/network/kv_client.cpp.o: CMakeFiles/kvstore.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/medha/distributed-kv-store/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/kvstore.dir/src/network/kv_client.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/kvstore.dir/src/network/kv_client.cpp.o -MF CMakeFiles/kvstore.dir/src/network/kv_client.cpp.o.d -o CMakeFiles/kvstore.dir/src/network/kv_client.cpp.o -c /home/medha/distributed-kv-store/src/network/kv_client.cpp
+
+CMakeFiles/kvstore.dir/src/network/kv_client.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/kvstore.dir/src/network/kv_client.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/medha/distributed-kv-store/src/network/kv_client.cpp > CMakeFiles/kvstore.dir/src/network/kv_client.cpp.i
+
+CMakeFiles/kvstore.dir/src/network/kv_client.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/kvstore.dir/src/network/kv_client.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/medha/distributed-kv-store/src/network/kv_client.cpp -o CMakeFiles/kvstore.dir/src/network/kv_client.cpp.s
+
 # Object files for target kvstore
 kvstore_OBJECTS = \
 "CMakeFiles/kvstore.dir/src/main.cpp.o" \
 "CMakeFiles/kvstore.dir/src/storage/storage_engine.cpp.o" \
 "CMakeFiles/kvstore.dir/src/hashing/consistent_hash.cpp.o" \
-"CMakeFiles/kvstore.dir/src/raft/raft_node.cpp.o"
+"CMakeFiles/kvstore.dir/src/raft/raft_node.cpp.o" \
+"CMakeFiles/kvstore.dir/src/network/kv.pb.cc.o" \
+"CMakeFiles/kvstore.dir/src/network/kv.grpc.pb.cc.o" \
+"CMakeFiles/kvstore.dir/src/network/kv_server.cpp.o" \
+"CMakeFiles/kvstore.dir/src/network/kv_client.cpp.o"
 
 # External object files for target kvstore
 kvstore_EXTERNAL_OBJECTS =
@@ -139,9 +199,13 @@ kvstore: CMakeFiles/kvstore.dir/src/main.cpp.o
 kvstore: CMakeFiles/kvstore.dir/src/storage/storage_engine.cpp.o
 kvstore: CMakeFiles/kvstore.dir/src/hashing/consistent_hash.cpp.o
 kvstore: CMakeFiles/kvstore.dir/src/raft/raft_node.cpp.o
+kvstore: CMakeFiles/kvstore.dir/src/network/kv.pb.cc.o
+kvstore: CMakeFiles/kvstore.dir/src/network/kv.grpc.pb.cc.o
+kvstore: CMakeFiles/kvstore.dir/src/network/kv_server.cpp.o
+kvstore: CMakeFiles/kvstore.dir/src/network/kv_client.cpp.o
 kvstore: CMakeFiles/kvstore.dir/build.make
 kvstore: CMakeFiles/kvstore.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/medha/distributed-kv-store/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable kvstore"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/medha/distributed-kv-store/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX executable kvstore"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/kvstore.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

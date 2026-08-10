@@ -2,3 +2,14 @@ PUT name Medha
 PUT university UNSW
 PUT project distributed-kv-store
 DELETE university 
+PUT name Medha
+PUT university UNSW
+PUT project distributed-kv-store
+DELETE university 
+PUT name Medha
+PUT university UNSW
+PUT project distributed-kv-store
+DELETE university 
+PUT name Medha
+PUT university UNSW
+DELETE university 

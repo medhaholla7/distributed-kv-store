@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/medha/distributed-kv-store/src
+CXX_INCLUDES = -I/home/medha/distributed-kv-store/src -I/home/medha/distributed-kv-store/src/network
 
 CXX_FLAGS = -std=gnu++17
 

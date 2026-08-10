@@ -529,3 +529,40 @@ events:
       
       
 ...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "/usr/share/cmake-3.28/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "/usr/share/cmake-3.28/Modules/FindProtobuf.cmake:541 (find_package)"
+      - "CMakeLists.txt:7 (find_package)"
+    directories:
+      source: "/home/medha/distributed-kv-store/build/CMakeFiles/CMakeScratch/TryCompile-DRspgm"
+      binary: "/home/medha/distributed-kv-store/build/CMakeFiles/CMakeScratch/TryCompile-DRspgm"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/medha/distributed-kv-store/build/CMakeFiles/CMakeScratch/TryCompile-DRspgm'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_235ab/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_235ab.dir/build.make CMakeFiles/cmTC_235ab.dir/build
+        gmake[1]: Entering directory '/home/medha/distributed-kv-store/build/CMakeFiles/CMakeScratch/TryCompile-DRspgm'
+        Building C object CMakeFiles/cmTC_235ab.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_235ab.dir/src.c.o -c /home/medha/distributed-kv-store/build/CMakeFiles/CMakeScratch/TryCompile-DRspgm/src.c
+        Linking C executable cmTC_235ab
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_235ab.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_235ab.dir/src.c.o -o cmTC_235ab 
+        gmake[1]: Leaving directory '/home/medha/distributed-kv-store/build/CMakeFiles/CMakeScratch/TryCompile-DRspgm'
+        
+      exitCode: 0
+...

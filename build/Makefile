@@ -177,6 +177,102 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/kvstore.dir/build.make CMakeFiles/kvstore.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
+src/network/kv.grpc.pb.o: src/network/kv.grpc.pb.cc.o
+.PHONY : src/network/kv.grpc.pb.o
+
+# target to build an object file
+src/network/kv.grpc.pb.cc.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kvstore.dir/build.make CMakeFiles/kvstore.dir/src/network/kv.grpc.pb.cc.o
+.PHONY : src/network/kv.grpc.pb.cc.o
+
+src/network/kv.grpc.pb.i: src/network/kv.grpc.pb.cc.i
+.PHONY : src/network/kv.grpc.pb.i
+
+# target to preprocess a source file
+src/network/kv.grpc.pb.cc.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kvstore.dir/build.make CMakeFiles/kvstore.dir/src/network/kv.grpc.pb.cc.i
+.PHONY : src/network/kv.grpc.pb.cc.i
+
+src/network/kv.grpc.pb.s: src/network/kv.grpc.pb.cc.s
+.PHONY : src/network/kv.grpc.pb.s
+
+# target to generate assembly for a file
+src/network/kv.grpc.pb.cc.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kvstore.dir/build.make CMakeFiles/kvstore.dir/src/network/kv.grpc.pb.cc.s
+.PHONY : src/network/kv.grpc.pb.cc.s
+
+src/network/kv.pb.o: src/network/kv.pb.cc.o
+.PHONY : src/network/kv.pb.o
+
+# target to build an object file
+src/network/kv.pb.cc.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kvstore.dir/build.make CMakeFiles/kvstore.dir/src/network/kv.pb.cc.o
+.PHONY : src/network/kv.pb.cc.o
+
+src/network/kv.pb.i: src/network/kv.pb.cc.i
+.PHONY : src/network/kv.pb.i
+
+# target to preprocess a source file
+src/network/kv.pb.cc.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kvstore.dir/build.make CMakeFiles/kvstore.dir/src/network/kv.pb.cc.i
+.PHONY : src/network/kv.pb.cc.i
+
+src/network/kv.pb.s: src/network/kv.pb.cc.s
+.PHONY : src/network/kv.pb.s
+
+# target to generate assembly for a file
+src/network/kv.pb.cc.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kvstore.dir/build.make CMakeFiles/kvstore.dir/src/network/kv.pb.cc.s
+.PHONY : src/network/kv.pb.cc.s
+
+src/network/kv_client.o: src/network/kv_client.cpp.o
+.PHONY : src/network/kv_client.o
+
+# target to build an object file
+src/network/kv_client.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kvstore.dir/build.make CMakeFiles/kvstore.dir/src/network/kv_client.cpp.o
+.PHONY : src/network/kv_client.cpp.o
+
+src/network/kv_client.i: src/network/kv_client.cpp.i
+.PHONY : src/network/kv_client.i
+
+# target to preprocess a source file
+src/network/kv_client.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kvstore.dir/build.make CMakeFiles/kvstore.dir/src/network/kv_client.cpp.i
+.PHONY : src/network/kv_client.cpp.i
+
+src/network/kv_client.s: src/network/kv_client.cpp.s
+.PHONY : src/network/kv_client.s
+
+# target to generate assembly for a file
+src/network/kv_client.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kvstore.dir/build.make CMakeFiles/kvstore.dir/src/network/kv_client.cpp.s
+.PHONY : src/network/kv_client.cpp.s
+
+src/network/kv_server.o: src/network/kv_server.cpp.o
+.PHONY : src/network/kv_server.o
+
+# target to build an object file
+src/network/kv_server.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kvstore.dir/build.make CMakeFiles/kvstore.dir/src/network/kv_server.cpp.o
+.PHONY : src/network/kv_server.cpp.o
+
+src/network/kv_server.i: src/network/kv_server.cpp.i
+.PHONY : src/network/kv_server.i
+
+# target to preprocess a source file
+src/network/kv_server.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kvstore.dir/build.make CMakeFiles/kvstore.dir/src/network/kv_server.cpp.i
+.PHONY : src/network/kv_server.cpp.i
+
+src/network/kv_server.s: src/network/kv_server.cpp.s
+.PHONY : src/network/kv_server.s
+
+# target to generate assembly for a file
+src/network/kv_server.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kvstore.dir/build.make CMakeFiles/kvstore.dir/src/network/kv_server.cpp.s
+.PHONY : src/network/kv_server.cpp.s
+
 src/raft/raft_node.o: src/raft/raft_node.cpp.o
 .PHONY : src/raft/raft_node.o
 
@@ -240,6 +336,18 @@ help:
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/network/kv.grpc.pb.o"
+	@echo "... src/network/kv.grpc.pb.i"
+	@echo "... src/network/kv.grpc.pb.s"
+	@echo "... src/network/kv.pb.o"
+	@echo "... src/network/kv.pb.i"
+	@echo "... src/network/kv.pb.s"
+	@echo "... src/network/kv_client.o"
+	@echo "... src/network/kv_client.i"
+	@echo "... src/network/kv_client.s"
+	@echo "... src/network/kv_server.o"
+	@echo "... src/network/kv_server.i"
+	@echo "... src/network/kv_server.s"
 	@echo "... src/raft/raft_node.o"
 	@echo "... src/raft/raft_node.i"
 	@echo "... src/raft/raft_node.s"
